@@ -5,21 +5,21 @@
 class OpslevelRunner < Formula
   desc "Command line tool that runs jobs for OpsLevel"
   homepage "https://www.opslevel.com/"
-  version "2026.12.8"
+  version "2026.12.24"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/OpsLevel/opslevel-runner/releases/download/v2026.12.8/opslevel-runner-darwin-amd64.tar.gz"
-      sha256 "b5acba78c037ceeea086dc8f2a6c847ed97a93b7e9f4efcb575b91d09d403881"
+      url "https://github.com/OpsLevel/opslevel-runner/releases/download/v2026.12.24/opslevel-runner-darwin-amd64.tar.gz"
+      sha256 "3866632ae4136867f89cbd9ff6d01ed2e5684b1559c92718767860999ddb0887"
 
       define_method(:install) do
         bin.install "opslevel-runner"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/OpsLevel/opslevel-runner/releases/download/v2026.12.8/opslevel-runner-darwin-arm64.tar.gz"
-      sha256 "bc144bb02613c5a330125eac430cfc523972ad8ab941bac1831757fd685d7579"
+      url "https://github.com/OpsLevel/opslevel-runner/releases/download/v2026.12.24/opslevel-runner-darwin-arm64.tar.gz"
+      sha256 "7a3b33b06f07cb2d73e6fda18d4a85ac5723f3d85008373e29d8955640fec18f"
 
       define_method(:install) do
         bin.install "opslevel-runner"
@@ -29,22 +29,22 @@ class OpslevelRunner < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/OpsLevel/opslevel-runner/releases/download/v2026.12.8/opslevel-runner-linux-amd64.tar.gz"
-      sha256 "ca79510604a6f572c47a1507f10b8ea58e33ac7e3030e6287c5f859ec8a29aef"
+      url "https://github.com/OpsLevel/opslevel-runner/releases/download/v2026.12.24/opslevel-runner-linux-amd64.tar.gz"
+      sha256 "8e12c11c3b08bb7d35d0d4b883b9862c61a7edd266683b66e0cd9ffc2535083f"
       define_method(:install) do
         bin.install "opslevel-runner"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/OpsLevel/opslevel-runner/releases/download/v2026.12.8/opslevel-runner-linux-arm.tar.gz"
-      sha256 "0166203de829e104b1bb2cd77c4bca39aa7f9873d1178864f6c014bb882baad6"
+      url "https://github.com/OpsLevel/opslevel-runner/releases/download/v2026.12.24/opslevel-runner-linux-arm.tar.gz"
+      sha256 "ed782ba19ff1ac81d6ccc895a27d574daee65e75f3bac21414e74460fe194734"
       define_method(:install) do
         bin.install "opslevel-runner"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/OpsLevel/opslevel-runner/releases/download/v2026.12.8/opslevel-runner-linux-arm64.tar.gz"
-      sha256 "9c28eb623775b08fd566473ae6af9f23dbe65dcd223481e1d7b580fb4144076a"
+      url "https://github.com/OpsLevel/opslevel-runner/releases/download/v2026.12.24/opslevel-runner-linux-arm64.tar.gz"
+      sha256 "cf7d22ccdb03f8dad8022f8a3657e235f3ca1527d10c6e89656c8a264391117c"
       define_method(:install) do
         bin.install "opslevel-runner"
       end
