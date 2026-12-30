@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Report Release To OpsLevel
-        uses: opslevel/report-deploy-github-action@v3.0.0
+        uses: opslevel/report-deploy-github-action@96f726be9dd07b2b862b4b2b6e13d775e322f708 # v3.0.0
         with:
           integration_url: ${{ secrets.DEPLOY_INTEGRATION_URL }}
           service: "homebrew_tap"
